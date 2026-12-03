@@ -1705,6 +1705,14 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/ba/2026/12/03/prefeitura-de-ipecaeta-ba-lanca-processo-seletivo-com-156-vagas/",
+    "data": "2026-12-03T13:57:35.103427+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/ba/2026/12/03/prefeitura-de-ipecaeta-ba-lanca-processo-seletivo-com-156-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/br/2026/08/18/agsus-anuncia-dois-editais-de-seletivo-com-salarios-de-ate-r-10-mil/",
     "data": "2026-10-17T12:18:39.055253+00:00",
     "descricao": "Situacao: inscricoes_abertas -> encerrado",
@@ -2213,6 +2221,30 @@
     "data": "2026-11-30T21:30:35.808133+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/es/2026/11/30/processo-seletivo-guarapari-es-prefeitura-oferta-94-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/es/2026/12/03/prefeitura-de-santa-teresa-no-espirito-santo-anuncia-selecao/",
+    "data": "2026-12-03T13:57:35.095351+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/es/2026/12/03/prefeitura-de-santa-teresa-no-espirito-santo-anuncia-selecao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/es/2026/12/03/processo-seletivo-mantenopolis-es-prefeitura-oferta-cargos/",
+    "data": "2026-12-03T13:57:35.093014+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/es/2026/12/03/processo-seletivo-mantenopolis-es-prefeitura-oferta-cargos/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/es/2026/12/03/seletivo-de-domingos-martins-es-prefeitura-abre-dois-editais/",
+    "data": "2026-12-03T13:57:35.094666+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/es/2026/12/03/seletivo-de-domingos-martins-es-prefeitura-abre-dois-editais/",
     "tipo": "apareceu"
   },
   {
@@ -3277,6 +3309,14 @@
     "data": "2026-12-03T10:18:09.786673+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/mg/2026/12/02/processo-seletivo-prefeitura-de-pimenta-mg-abre-101-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/03/prefeitura-de-perdigao-em-minas-gerais-lanca-edital-de-seletivo/",
+    "data": "2026-12-03T13:57:35.093867+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/03/prefeitura-de-perdigao-em-minas-gerais-lanca-edital-de-seletivo/",
     "tipo": "apareceu"
   },
   {
@@ -4397,6 +4437,22 @@
     "data": "2026-12-03T10:18:09.777767+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/pr/2026/12/02/processo-seletivo-doutor-ulysses-pr-prefeitura-abre-69-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pr/2026/12/03/autarquia-de-cambira-pr-anuncia-novo-processo-seletivo/",
+    "data": "2026-12-03T13:57:35.097533+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pr/2026/12/03/autarquia-de-cambira-pr-anuncia-novo-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pr/2026/12/03/prefeitura-de-peabiru-no-parana-anuncia-processo-seletivo/",
+    "data": "2026-12-03T13:57:35.099096+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pr/2026/12/03/prefeitura-de-peabiru-no-parana-anuncia-processo-seletivo/",
     "tipo": "apareceu"
   },
   {
@@ -5613,6 +5669,14 @@
     "data": "2026-12-03T10:18:09.788022+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/rs/2026/12/02/prefeitura-de-victor-graeff-rs-abre-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/03/concurso-de-tres-arroios-rs-prefeitura-abre-88-vagas/",
+    "data": "2026-12-03T13:57:35.099841+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/03/concurso-de-tres-arroios-rs-prefeitura-abre-88-vagas/",
     "tipo": "apareceu"
   },
   {
@@ -7113,6 +7177,30 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sc/2026/12/03/concurso-prefeitura-de-belmonte-santa-catarina-edital-publicado/",
+    "data": "2026-12-03T13:57:35.102032+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sc/2026/12/03/concurso-prefeitura-de-belmonte-santa-catarina-edital-publicado/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sc/2026/12/03/fahece-em-santa-catarina-divulga-10-editais-de-seletivo/",
+    "data": "2026-12-03T13:57:35.092145+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sc/2026/12/03/fahece-em-santa-catarina-divulga-10-editais-de-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sc/2026/12/03/prefeitura-de-belmonte-em-sc-lanca-processo-seletivo/",
+    "data": "2026-12-03T13:57:35.098397+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sc/2026/12/03/prefeitura-de-belmonte-em-sc-lanca-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/se/2026/10/30/prefeitura-de-itabaiana-se-abre-38-vagas-de-ate-r-45-mil-em-seletivo/",
     "data": "2026-10-30T17:15:56.679362+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -8469,6 +8557,38 @@
     "data": "2026-12-03T10:18:09.785975+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/sp/2026/12/02/concurso-guarda-de-monte-mor-sp-abre-20-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/03/concurso-prefeitura-de-duartina-sp-oferece-55-vagas/",
+    "data": "2026-12-03T13:57:35.102676+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/03/concurso-prefeitura-de-duartina-sp-oferece-55-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/03/concurso-prefeitura-de-mesopolis-sao-paulo-abre-52-vagas/",
+    "data": "2026-12-03T13:57:35.101288+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/03/concurso-prefeitura-de-mesopolis-sao-paulo-abre-52-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/03/engenheiro-coelho-sp-abre-concurso-publico-com-82-vagas/",
+    "data": "2026-12-03T13:57:35.088530+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/03/engenheiro-coelho-sp-abre-concurso-publico-com-82-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/03/processo-seletivo-taiuva-sp-prefeitura-abre-17-vagas/",
+    "data": "2026-12-03T13:57:35.100572+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/03/processo-seletivo-taiuva-sp-prefeitura-abre-17-vagas/",
     "tipo": "apareceu"
   },
   {
@@ -10093,6 +10213,14 @@
     "data": "2026-11-26T18:32:13.811110+00:00",
     "descricao": "Entrou no radar pela fonte aocp, como inscricoes_abertas",
     "link": "https://www.institutoaocp.org.br/concursos/729",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://www.institutoaocp.org.br/concursos/730",
+    "data": "2026-12-03T13:58:53.589386+00:00",
+    "descricao": "Entrou no radar pela fonte aocp, como edital_publicado",
+    "link": "https://www.institutoaocp.org.br/concursos/730",
     "tipo": "apareceu"
   },
   {
