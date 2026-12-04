@@ -569,6 +569,14 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/Concurso.aspx?ID=364",
+    "data": "2026-12-04T17:08:14.604426+00:00",
+    "descricao": "Situacao: inscricoes_abertas -> edital_publicado",
+    "link": "https://concurso.idib.org.br/Concurso.aspx?ID=364",
+    "tipo": "edital_publicado"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concurso.idib.org.br/Concurso.aspx?ID=365",
     "data": "2026-10-11T18:11:25.962427+00:00",
     "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
@@ -1385,6 +1393,22 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/beneficios-sociais/2026/12/04/aposentadorias-e-beneficios-do-inss-em-2027-valores-previstos-para-o-piso-e-o-teto/",
+    "data": "2026-12-04T17:06:51.078308+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como desconhecida",
+    "link": "https://concursosnobrasil.com/beneficios-sociais/2026/12/04/aposentadorias-e-beneficios-do-inss-em-2027-valores-previstos-para-o-piso-e-o-teto/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/beneficios-sociais/2026/12/04/bolsa-familia-de-dezembro-tera-calendario-unificado-com-data-unica/",
+    "data": "2026-12-04T17:06:51.081256+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como desconhecida",
+    "link": "https://concursosnobrasil.com/beneficios-sociais/2026/12/04/bolsa-familia-de-dezembro-tera-calendario-unificado-com-data-unica/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/calendario_inss_de_novembro/",
     "data": "2026-10-31T14:37:10.061030+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -1453,6 +1477,22 @@
     "data": "2026-11-13T18:51:55.544249+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/2026/11/13/rede-sarah-lanca-dois-seletivos-com-salarios-de-ate-r-149-mil/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/2026/12/04/concurso-prf-quadro-de-policiais-tera-1-000-novos-cargos/",
+    "data": "2026-12-04T17:06:51.077369+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como prevista",
+    "link": "https://concursosnobrasil.com/concursos/2026/12/04/concurso-prf-quadro-de-policiais-tera-1-000-novos-cargos/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/2026/12/04/concurso-receita-federal-com-146-vagas-edital-em-breve/",
+    "data": "2026-12-04T17:06:51.075930+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/2026/12/04/concurso-receita-federal-com-146-vagas-edital-em-breve/",
     "tipo": "apareceu"
   },
   {
@@ -1713,6 +1753,14 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/ba/2026/12/04/fsvc-ba-divulga-edital-de-processo-seletivo/",
+    "data": "2026-12-04T17:06:51.074484+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/ba/2026/12/04/fsvc-ba-divulga-edital-de-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/br/2026/08/18/agsus-anuncia-dois-editais-de-seletivo-com-salarios-de-ate-r-10-mil/",
     "data": "2026-10-17T12:18:39.055253+00:00",
     "descricao": "Situacao: inscricoes_abertas -> encerrado",
@@ -1725,6 +1773,22 @@
     "data": "2026-10-31T14:37:10.077621+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/br/2026/10/30/cnu-2027-devera-oferecer-ate-3-mil-vagas-mas-ainda-nao-tem-data/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/br/2026/12/04/concurso-pf-medida-provisoria-cria-600-cargos/",
+    "data": "2026-12-04T17:06:51.079886+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/br/2026/12/04/concurso-pf-medida-provisoria-cria-600-cargos/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/br/2026/12/04/concurso-policia-penal-federal-500-novos-cargos-criados/",
+    "data": "2026-12-04T17:06:51.076617+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como prevista",
+    "link": "https://concursosnobrasil.com/concursos/br/2026/12/04/concurso-policia-penal-federal-500-novos-cargos-criados/",
     "tipo": "apareceu"
   },
   {
@@ -5681,6 +5745,46 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/04/porto-maua-no-rs-abre-processo-seletivo-na-area-da-agricultura/",
+    "data": "2026-12-04T17:06:51.079066+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/04/porto-maua-no-rs-abre-processo-seletivo-na-area-da-agricultura/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/04/prefeitura-de-andre-da-rocha-rs-divulga-edital-de-seletivo/",
+    "data": "2026-12-04T17:06:51.083501+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/04/prefeitura-de-andre-da-rocha-rs-divulga-edital-de-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/04/prefeitura-de-floriano-peixoto-no-rs-anuncia-editais-de-selecao/",
+    "data": "2026-12-04T17:06:51.072166+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/04/prefeitura-de-floriano-peixoto-no-rs-anuncia-editais-de-selecao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/04/prefeitura-de-sao-pedro-do-sul-rs-realiza-processo-seletivo/",
+    "data": "2026-12-04T17:06:51.068830+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/04/prefeitura-de-sao-pedro-do-sul-rs-realiza-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/04/seletivo-de-arroio-dos-ratos-no-rs-edital-e-inscricoes/",
+    "data": "2026-12-04T17:06:51.072980+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/04/seletivo-de-arroio-dos-ratos-no-rs-edital-e-inscricoes/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/sc/2026/08/07/celesc-distribuicao-s-a-lanca-edital-de-concurso-com-salarios-iniciais-de-ate-r-69-mil/",
     "data": "2026-09-24T13:53:57.371000+00:00",
     "descricao": "Situacao: inscricoes_abertas -> encerrado",
@@ -8593,6 +8697,30 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/04/concurso-prefeitura-de-uniao-paulista-sp-edital-e-inscricoes/",
+    "data": "2026-12-04T17:06:51.073729+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/04/concurso-prefeitura-de-uniao-paulista-sp-edital-e-inscricoes/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/04/concurso-sabf-de-aguas-de-lindoia-sao-paulo-saiu-edital/",
+    "data": "2026-12-04T17:06:51.075238+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/04/concurso-sabf-de-aguas-de-lindoia-sao-paulo-saiu-edital/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/04/prefeitura-de-tupa-sp-anuncia-processo-seletivo-da-educacao/",
+    "data": "2026-12-04T17:06:51.080566+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/04/prefeitura-de-tupa-sp-anuncia-processo-seletivo-da-educacao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/to/2026/10/09/cref-24-to-abre-seletivo-com-vagas-para-niveis-medio-e-superior-em-palmas/",
     "data": "2026-10-09T15:06:22.618959+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -9174,6 +9302,14 @@
     "descricao": "Entrou no radar pela fonte fepese, como inscricoes_abertas",
     "link": "https://fepese.org.br/concurso/2026-prefeitura-municipal-de-concordia-concurso-publico/",
     "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://fepese.org.br/concurso/2026-prefeitura-municipal-de-concordia-concurso-publico/",
+    "data": "2026-12-04T17:07:03.092662+00:00",
+    "descricao": "Situacao: inscricoes_abertas -> edital_publicado",
+    "link": "https://fepese.org.br/concurso/2026-prefeitura-municipal-de-concordia-concurso-publico/",
+    "tipo": "edital_publicado"
   },
   {
     "avisado_em": null,
