@@ -6433,7 +6433,47 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:23.543571+00:00",
+    "atualizado_em": "2026-12-08T00:50:27.600852+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-08T00:50:27.600851+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Benefícios Sociais",
+        "Notícia"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Não parece concurso: o título não fala em vaga, edital nem inscrição.",
+    "municipio": null,
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-07T22:58:45+00:00",
+    "relevancia": "indefinida",
+    "resumo": "Existem dois caminhos possíveis que o Governo Federal pode seguir para o novo calendário do Bolsa Família. A partir disso, projetamos as datas previstas para janeiro.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "desconhecida",
+    "tipo": "noticia",
+    "titulo": "Bolsa Família de Janeiro 2027: calendário previsto de pagamentos",
+    "uf": null,
+    "url": "https://concursosnobrasil.com/beneficios-sociais/2026/12/07/bolsa-familia-de-janeiro-2027-calendario-previsto-de-pagamentos/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
+    "atualizado_em": "2026-12-08T00:50:27.602868+00:00",
     "avisado_em": null,
     "banca": null,
     "coletado_em": "2026-12-07T21:57:23.543569+00:00",
@@ -104504,6 +104544,45 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
+    "atualizado_em": "2026-12-08T00:50:27.598675+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-08T00:50:27.598673+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Santa Catarina"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Concurso de SC, mas não identifiquei o município no título.",
+    "municipio": null,
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-07T23:07:25+00:00",
+    "relevancia": "indefinida",
+    "resumo": "Edital contempla funções de níveis alfabetizado, médio e superior, com oportunidades na educação e em áreas operacionais.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "seletivo",
+    "titulo": "Prefeitura de Santa Terezinha SC lança processo seletivo",
+    "uf": "SC",
+    "url": "https://concursosnobrasil.com/concursos/sc/2026/12/07/prefeitura-de-santa-terezinha-sc-lanca-processo-seletivo/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
     "atualizado_em": "2026-12-07T21:57:23.559553+00:00",
     "avisado_em": null,
     "banca": null,
@@ -104543,7 +104622,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:23.540598+00:00",
+    "atualizado_em": "2026-12-08T00:50:27.601554+00:00",
     "avisado_em": null,
     "banca": null,
     "coletado_em": "2026-12-07T21:57:23.540594+00:00",
@@ -104575,7 +104654,7 @@
     "salario_manual": false,
     "situacao": "edital_publicado",
     "tipo": "concurso",
-    "titulo": "Santa Terezinha, SC, realiza concurso com 41 vagas + CR",
+    "titulo": "Santa Terezinha, SC, realiza concurso com 41 vagas e cadastros",
     "uf": "SC",
     "url": "https://concursosnobrasil.com/concursos/sc/2026/12/07/santa-terezinha-sc-realiza-concurso-com-41-vagas-cr/"
   },
@@ -130890,7 +130969,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.893861+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.667321+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.251241+00:00",
@@ -130931,7 +131010,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.894806+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.668010+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.252590+00:00",
@@ -131669,7 +131748,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.890061+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.664711+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.245070+00:00",
@@ -131710,7 +131789,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.884364+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.660567+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.234877+00:00",
@@ -131751,7 +131830,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.889541+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.664324+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.244418+00:00",
@@ -131792,7 +131871,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.882936+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.659554+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.232352+00:00",
@@ -134252,7 +134331,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.854350+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.639051+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.180502+00:00",
@@ -134293,7 +134372,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.853822+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.638694+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.179727+00:00",
@@ -134334,7 +134413,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.862131+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.644534+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.195945+00:00",
@@ -134375,7 +134454,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.858534+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.642075+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.187801+00:00",
@@ -134416,7 +134495,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.861628+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.644177+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.195072+00:00",
@@ -134498,7 +134577,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.852268+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.637610+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.176220+00:00",
@@ -136015,7 +136094,7 @@
   {
     "alvo": "principal",
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.795904+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.597263+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.061132+00:00",
@@ -137173,7 +137252,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.806160+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.604676+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.078467+00:00",
@@ -137788,7 +137867,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.811743+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.608491+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.087598+00:00",
@@ -137870,7 +137949,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.807426+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.605523+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.080455+00:00",
@@ -138321,7 +138400,7 @@
   {
     "alvo": "principal",
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.789072+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.592432+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.051696+00:00",
@@ -138578,7 +138657,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.796524+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.597703+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.061891+00:00",
@@ -138947,7 +139026,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.777617+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.583979+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.033534+00:00",
@@ -140095,7 +140174,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.769213+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.578011+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.021849+00:00",
@@ -140382,7 +140461,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.773196+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.580828+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.027317+00:00",
@@ -140423,7 +140502,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.761218+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.572270+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.009837+00:00",
@@ -140464,7 +140543,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.768641+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.577637+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.021229+00:00",
@@ -141120,7 +141199,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.916479+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.683574+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.288246+00:00",
@@ -141161,7 +141240,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.915497+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.682854+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.286528+00:00",
@@ -141202,7 +141281,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.907720+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.677294+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.275046+00:00",
@@ -141243,7 +141322,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.916022+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.683206+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.287509+00:00",
@@ -141530,7 +141609,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.912008+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.680280+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.280859+00:00",
@@ -141694,7 +141773,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.909540+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.678596+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.277290+00:00",
@@ -141735,7 +141814,7 @@
   {
     "alvo": "principal",
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.758055+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.570052+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.005149+00:00",
@@ -142237,7 +142316,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.751386+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.565281+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.995176+00:00",
@@ -142278,7 +142357,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.752388+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.565998+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.996549+00:00",
@@ -142319,7 +142398,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.750836+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.564913+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.994566+00:00",
@@ -142360,7 +142439,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.751876+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.565650+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.995912+00:00",
@@ -142524,7 +142603,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.757328+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.569520+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.003932+00:00",
@@ -142565,7 +142644,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.753775+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.566995+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.998480+00:00",
@@ -142811,7 +142890,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.740626+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.557630+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.978478+00:00",
@@ -143221,7 +143300,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.737811+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.555672+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.974642+00:00",
@@ -143262,7 +143341,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.738328+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.556037+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.975286+00:00",
@@ -143303,7 +143382,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.737272+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.555265+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.973868+00:00",
@@ -143344,7 +143423,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.739712+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.556981+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.977248+00:00",
@@ -143590,7 +143669,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.747590+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.562646+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.989566+00:00",
@@ -143631,7 +143710,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.746609+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.561952+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.987570+00:00",
@@ -143672,7 +143751,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.742463+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.558937+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.981133+00:00",
@@ -143836,7 +143915,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.741143+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.557990+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.979096+00:00",
@@ -143877,7 +143956,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.746125+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.561596+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.986621+00:00",
@@ -144369,7 +144448,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.716830+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.540293+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.940805+00:00",
@@ -144410,7 +144489,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.716304+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.539920+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.940152+00:00",
@@ -144451,7 +144530,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.721540+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.543798+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.949246+00:00",
@@ -144492,7 +144571,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.722097+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.544176+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.950197+00:00",
@@ -144533,7 +144612,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.726334+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.547199+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.956627+00:00",
@@ -144574,7 +144653,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.715756+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.539522+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.939177+00:00",
@@ -144615,7 +144694,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.715238+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.539120+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.938508+00:00",
@@ -144656,7 +144735,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.723563+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.545241+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.953004+00:00",
@@ -144861,7 +144940,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.728899+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.549208+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.961044+00:00",
@@ -144902,7 +144981,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.727891+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.548416+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.959785+00:00",
@@ -144943,7 +145022,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.725212+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.546392+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.954995+00:00",
@@ -145189,7 +145268,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.724663+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.546018+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.954377+00:00",
@@ -145230,7 +145309,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.726830+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.547592+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.957793+00:00",
@@ -145271,7 +145350,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.728388+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.548828+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.960430+00:00",
@@ -145312,7 +145391,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.732550+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.551849+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.966487+00:00",
@@ -145804,7 +145883,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.709841+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.535175+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.931339+00:00",
@@ -145845,7 +145924,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.708809+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.534412+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.930067+00:00",
@@ -145896,7 +145975,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.709325+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.534802+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.930692+00:00",
@@ -145937,7 +146016,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.702827+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.530033+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.921197+00:00",
@@ -146195,7 +146274,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.710936+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.535998+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.932736+00:00",
@@ -146236,7 +146315,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.713791+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.538080+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.936696+00:00",
@@ -146277,7 +146356,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.707837+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.533629+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.928815+00:00",
@@ -146330,7 +146409,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.704827+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.531421+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.924859+00:00",
@@ -146384,7 +146463,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.714715+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.538756+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.937893+00:00",
@@ -146507,7 +146586,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.710385+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.535586+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.931951+00:00",
@@ -146630,7 +146709,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.692635+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.522616+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.908094+00:00",
@@ -146681,7 +146760,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.692141+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.522253+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.907017+00:00",
@@ -146734,7 +146813,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.702324+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.529661+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.920445+00:00",
@@ -146786,7 +146865,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.701771+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.529266+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.919815+00:00",
@@ -147044,7 +147123,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.695168+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.524479+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.911423+00:00",
@@ -147098,7 +147177,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.697226+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.525985+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.913884+00:00",
@@ -147192,7 +147271,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.691613+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.521886+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.905257+00:00",
@@ -147245,7 +147324,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.693506+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.523221+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.909556+00:00",
@@ -147297,7 +147376,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.696100+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.525148+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.912573+00:00",
@@ -147350,7 +147429,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.698765+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.527093+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.915736+00:00",
@@ -147403,7 +147482,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.699236+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.527429+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.916367+00:00",
@@ -147497,7 +147576,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.697762+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.526369+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.914505+00:00",
@@ -147550,7 +147629,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.698304+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.526757+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.915124+00:00",
@@ -147766,7 +147845,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.684561+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.516771+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.893728+00:00",
@@ -148227,7 +148306,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.686689+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.518272+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.897617+00:00",
@@ -148526,7 +148605,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.689947+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.520670+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.902738+00:00",
@@ -148579,7 +148658,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.677854+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.511878+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.882277+00:00",
@@ -148632,7 +148711,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.678377+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.512240+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.882885+00:00",
@@ -148890,7 +148969,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.686196+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.517930+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.897003+00:00",
@@ -148942,7 +149021,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.687191+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.518626+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.898247+00:00",
@@ -149077,7 +149156,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.671413+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.507158+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.871577+00:00",
@@ -149130,7 +149209,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.666171+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.504236+00:00",
     "avisado_em": "2026-09-18T04:13:57.909849+00:00",
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.865394+00:00",
@@ -149880,7 +149959,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.676174+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.510631+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.879677+00:00",
@@ -149931,7 +150010,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.675677+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.510256+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.878796+00:00",
@@ -149983,7 +150062,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.673835+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.508941+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.875647+00:00",
@@ -150035,7 +150114,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.673361+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.508592+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.874921+00:00",
@@ -150087,7 +150166,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.672820+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.508214+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.874208+00:00",
@@ -150221,7 +150300,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.667864+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.504806+00:00",
     "avisado_em": "2026-09-18T04:13:57.909886+00:00",
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.866602+00:00",
@@ -150357,7 +150436,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.668527+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.505228+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.867275+00:00",
@@ -150697,7 +150776,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:35.734350+00:00",
+    "atualizado_em": "2026-12-08T00:50:39.553168+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.968934+00:00",
@@ -154352,7 +154431,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:36.410821+00:00",
+    "atualizado_em": "2026-12-08T00:50:40.052061+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.328658+00:00",
@@ -154428,7 +154507,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:36.404653+00:00",
+    "atualizado_em": "2026-12-08T00:50:40.047517+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.318618+00:00",
@@ -154667,7 +154746,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:36.411373+00:00",
+    "atualizado_em": "2026-12-08T00:50:40.052432+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.330411+00:00",
@@ -156765,7 +156844,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:36.407176+00:00",
+    "atualizado_em": "2026-12-08T00:50:40.049326+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.323277+00:00",
@@ -157641,7 +157720,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:36.412513+00:00",
+    "atualizado_em": "2026-12-08T00:50:40.053263+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.332889+00:00",
@@ -157679,7 +157758,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-07T21:57:36.407768+00:00",
+    "atualizado_em": "2026-12-08T00:50:40.049795+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.324151+00:00",
