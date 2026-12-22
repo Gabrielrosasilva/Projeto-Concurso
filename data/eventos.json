@@ -793,6 +793,14 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/editais/375",
+    "data": "2026-12-22T15:58:04.597373+00:00",
+    "descricao": "Situacao: inscricoes_abertas -> edital_publicado",
+    "link": "https://concurso.idib.org.br/editais/375",
+    "tipo": "edital_publicado"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concurso.idib.org.br/editais/383",
     "data": "2026-12-16T03:49:11.715785+00:00",
     "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
@@ -1909,6 +1917,14 @@
     "data": "2026-12-20T14:38:23.541896+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/ba/2026/12/19/concurso-pge-ba-editais-sao-publicados-com-135-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/ba/2026/12/22/prefeitura-de-tanquinho-ba-abre-27-vagas-em-concurso/",
+    "data": "2026-12-22T15:56:48.997567+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/ba/2026/12/22/prefeitura-de-tanquinho-ba-abre-27-vagas-em-concurso/",
     "tipo": "apareceu"
   },
   {
@@ -3889,6 +3905,30 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/pgm-de-belo-horizonte-mg-abre-selecao-de-estagio/",
+    "data": "2026-12-22T15:56:49.006232+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/22/pgm-de-belo-horizonte-mg-abre-selecao-de-estagio/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/prefeitura-de-virgem-da-lapa-mg-abre-112-vagas-em-seletivo/",
+    "data": "2026-12-22T15:56:49.004587+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/22/prefeitura-de-virgem-da-lapa-mg-abre-112-vagas-em-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/processo-seletivo-cismas-mg-edital-e-inscricao/",
+    "data": "2026-12-22T15:56:49.006720+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/22/processo-seletivo-cismas-mg-edital-e-inscricao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/ms/2026/09/25/ms-prefeitura-de-coxim-promove-edital-com-vaga-de-nivel-fundamental/",
     "data": "2026-09-26T13:29:04.530844+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -4173,6 +4213,14 @@
     "data": "2026-12-19T14:14:56.218560+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/ms/2026/12/18/processo-seletivo-prefeitura-de-caracol-ms-tem-25-vagas-em-edital/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/ms/2026/12/22/prefeitura-de-caarapo-ms-anuncia-processo-seletivo/",
+    "data": "2026-12-22T15:56:49.003468+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/ms/2026/12/22/prefeitura-de-caarapo-ms-anuncia-processo-seletivo/",
     "tipo": "apareceu"
   },
   {
@@ -4757,6 +4805,14 @@
     "data": "2026-12-18T17:02:34.926255+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/pe/2026/12/18/prefeitura-de-gloria-do-goita-pe-anuncia-279-vagas-em-selecao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pe/2026/12/22/prefeitura-de-oroco-pernambuco-oferece-107-vagas-em-selecao/",
+    "data": "2026-12-22T15:56:49.005159+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pe/2026/12/22/prefeitura-de-oroco-pernambuco-oferece-107-vagas-em-selecao/",
     "tipo": "apareceu"
   },
   {
@@ -5421,6 +5477,14 @@
     "data": "2026-12-21T18:01:37.271946+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/pr/2026/12/21/prefeitura-de-sao-miguel-do-iguacu-no-pr-divulga-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pr/2026/12/22/concurso-uenp-pr-abre-20-vagas-para-professores/",
+    "data": "2026-12-22T15:56:49.002877+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pr/2026/12/22/concurso-uenp-pr-abre-20-vagas-para-professores/",
     "tipo": "apareceu"
   },
   {
@@ -6933,6 +6997,30 @@
     "data": "2026-12-21T18:01:37.268058+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/rs/2026/12/21/processo-seletivo-prefeitura-de-fagundes-varela-rs-saiu-edital/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/22/prefeitura-de-coronel-bicaco-no-rs-publica-edital-de-seletivo/",
+    "data": "2026-12-22T15:56:49.007729+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/22/prefeitura-de-coronel-bicaco-no-rs-publica-edital-de-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/22/prefeitura-de-pelotas-rs-abre-80-vagas-em-processo-seletivo/",
+    "data": "2026-12-22T15:56:49.007207+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/22/prefeitura-de-pelotas-rs-abre-80-vagas-em-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/22/processo-seletivo-prefeitura-de-sao-marcos-rs-editais-abertos/",
+    "data": "2026-12-22T15:56:49.008667+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/22/processo-seletivo-prefeitura-de-sao-marcos-rs-editais-abertos/",
     "tipo": "apareceu"
   },
   {
@@ -8713,6 +8801,22 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sc/2026/12/22/prefeitura-de-bombinhas-em-santa-catarina-divulga-seletivo/",
+    "data": "2026-12-22T15:56:49.005746+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sc/2026/12/22/prefeitura-de-bombinhas-em-santa-catarina-divulga-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sc/2026/12/22/prefeitura-de-brusque-em-santa-catarina-abre-vagas-em-seletivo/",
+    "data": "2026-12-22T15:56:49.002244+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sc/2026/12/22/prefeitura-de-brusque-em-santa-catarina-abre-vagas-em-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/se/2026/10/30/prefeitura-de-itabaiana-se-abre-38-vagas-de-ate-r-45-mil-em-seletivo/",
     "data": "2026-10-30T17:15:56.679362+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -10389,6 +10493,30 @@
     "data": "2026-12-21T18:01:37.274133+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/sp/2026/12/21/prefeitura-de-mendonca-em-sao-paulo-lanca-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/22/concurso-prefeitura-de-gastao-vidigal-sp-45-vagas-em-edital/",
+    "data": "2026-12-22T15:56:49.008187+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/22/concurso-prefeitura-de-gastao-vidigal-sp-45-vagas-em-edital/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/22/concurso-prefeitura-de-quata-em-sao-paulo-edital-aberto/",
+    "data": "2026-12-22T15:56:49.001189+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/22/concurso-prefeitura-de-quata-em-sao-paulo-edital-aberto/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/22/processo-seletivo-famesp-sp-edital-e-inscricao/",
+    "data": "2026-12-22T15:56:49.004047+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/22/processo-seletivo-famesp-sp-edital-e-inscricao/",
     "tipo": "apareceu"
   },
   {
