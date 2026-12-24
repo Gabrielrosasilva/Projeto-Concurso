@@ -801,10 +801,34 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/editais/375",
+    "data": "2026-12-24T15:51:45.137884+00:00",
+    "descricao": "Situacao: edital_publicado -> inscricoes_abertas",
+    "link": "https://concurso.idib.org.br/editais/375",
+    "tipo": "inscricoes_abertas"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concurso.idib.org.br/editais/383",
     "data": "2026-12-16T03:49:11.715785+00:00",
     "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
     "link": "https://concurso.idib.org.br/editais/383",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/editais/388",
+    "data": "2026-12-24T15:51:45.135605+00:00",
+    "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
+    "link": "https://concurso.idib.org.br/editais/388",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/editais/389",
+    "data": "2026-12-24T15:51:45.136712+00:00",
+    "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
+    "link": "https://concurso.idib.org.br/editais/389",
     "tipo": "apareceu"
   },
   {
@@ -2169,6 +2193,14 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/ce/2026/12/24/concurso-camara-de-morrinhos-ce-e-divulgado/",
+    "data": "2026-12-24T15:50:30.428549+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/ce/2026/12/24/concurso-camara-de-morrinhos-ce-e-divulgado/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/df/2026/10/02/camara-dos-deputados-publica-edital-de-concurso-com-184-vagas-e-iniciais-de-r-32-mil/",
     "data": "2026-10-03T14:09:52.257355+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -2901,6 +2933,14 @@
     "data": "2026-12-22T18:20:54.342997+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/go/2026/12/22/concurso-inaciolandia-go-prefeitura-e-camara-abrem-256-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/go/2026/12/24/prefeitura-de-cacu-em-goias-abre-79-vagas-em-processo-seletivo/",
+    "data": "2026-12-24T15:50:30.435251+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/go/2026/12/24/prefeitura-de-cacu-em-goias-abre-79-vagas-em-processo-seletivo/",
     "tipo": "apareceu"
   },
   {
@@ -5105,6 +5145,62 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-itaueira-piaui-prefeitura-edital-com-lanca-126-vagas/",
+    "data": "2026-12-24T15:50:30.435964+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-itaueira-piaui-prefeitura-edital-com-lanca-126-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-baixa-grande-do-ribeiro-pi-50-vagas/",
+    "data": "2026-12-24T15:50:30.433089+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-baixa-grande-do-ribeiro-pi-50-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-barra-dalcantara-pi-tem-edital-aberto/",
+    "data": "2026-12-24T15:50:30.427703+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-barra-dalcantara-pi-tem-edital-aberto/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-ribeiro-goncalves-pi-edital-aberto/",
+    "data": "2026-12-24T15:50:30.433852+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-ribeiro-goncalves-pi-edital-aberto/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-sussuapara-pi-edital-e-inscricao/",
+    "data": "2026-12-24T15:50:30.424326+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-sussuapara-pi-edital-e-inscricao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-uniao-pi-inscricao-para-465-vagas/",
+    "data": "2026-12-24T15:50:30.429364+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-uniao-pi-inscricao-para-465-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/prefeitura-de-arraial-no-piaui-abre-concurso-de-nivel-superior/",
+    "data": "2026-12-24T15:50:30.432363+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pi/2026/12/24/prefeitura-de-arraial-no-piaui-abre-concurso-de-nivel-superior/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/pr/2026/09/25/concurso-camara-de-rio-azul-pr-oferece-vencimento-de-ate-r-5-275/",
     "data": "2026-09-26T13:29:04.528663+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -5637,6 +5733,14 @@
     "data": "2026-12-23T18:19:11.130322+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/pr/2026/12/23/concurso-saaek-de-kalore-pr-edital-e-inscricao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pr/2026/12/24/processo-seletivo-da-prefeitura-de-manfrinopolis-pr-saiu-edital/",
+    "data": "2026-12-24T15:50:30.437349+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pr/2026/12/24/processo-seletivo-da-prefeitura-de-manfrinopolis-pr-saiu-edital/",
     "tipo": "apareceu"
   },
   {
@@ -7189,6 +7293,14 @@
     "data": "2026-12-23T15:50:52.172645+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/rs/2026/12/23/concurso-prefeitura-de-hulha-negra-rs-80-vagas-em-edital/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/24/processo-seletivo-tupancireta-rs-prefeitura-publica-edital/",
+    "data": "2026-12-24T15:50:30.430070+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/24/processo-seletivo-tupancireta-rs-prefeitura-publica-edital/",
     "tipo": "apareceu"
   },
   {
@@ -10757,6 +10869,38 @@
     "data": "2026-12-23T15:50:52.170587+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/sp/2026/12/23/prefeitura-de-severinia-sp-abre-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/24/prefeitura-de-pompeia-em-sao-paulo-abre-processo-seletivo/",
+    "data": "2026-12-24T15:50:30.431635+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/24/prefeitura-de-pompeia-em-sao-paulo-abre-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/24/prefeitura-de-sao-sebastiao-da-grama-sp-lanca-seletivo/",
+    "data": "2026-12-24T15:50:30.436613+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/24/prefeitura-de-sao-sebastiao-da-grama-sp-lanca-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/24/prefeitura-de-sao-sebastiao-sp-oferta-36-vagas-em-seletivo/",
+    "data": "2026-12-24T15:50:30.430847+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/24/prefeitura-de-sao-sebastiao-sp-oferta-36-vagas-em-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/sp/2026/12/24/processo-seletivo-nova-luzitania-sp-prefeitura-anuncia-funcoes/",
+    "data": "2026-12-24T15:50:30.434575+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/sp/2026/12/24/processo-seletivo-nova-luzitania-sp-prefeitura-anuncia-funcoes/",
     "tipo": "apareceu"
   },
   {
