@@ -6914,6 +6914,46 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.957464+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.957463+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Benefícios Sociais",
+        "Notícia"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Não parece concurso: o título não fala em vaga, edital nem inscrição.",
+    "municipio": null,
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T16:39:20+00:00",
+    "relevancia": "indefinida",
+    "resumo": "A partir de 2027, os pagamentos mensais serão feitos em 4 dias úteis em vez de 10. O escalonamento continuará seguindo o dígito final do documento NIS.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "desconhecida",
+    "tipo": "noticia",
+    "titulo": "Calendário Bolsa Família de Janeiro 2027: Governo divulga datas",
+    "uf": null,
+    "url": "https://concursosnobrasil.com/beneficios-sociais/2026/12/24/calendario-bolsa-familia-de-janeiro-2027-governo-divulga-datas/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
     "atualizado_em": "2026-12-09T23:31:27.869365+00:00",
     "avisado_em": null,
     "banca": null,
@@ -60365,6 +60405,45 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.958613+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.958612+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Piauí"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Órgão de Freitas (PI): prova aplicada fora de SC.",
+    "municipio": "Freitas",
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T16:07:16+00:00",
+    "relevancia": "remoto",
+    "resumo": "Concurso de José de Freitas (PI) oferece 96 vagas imediatas e 205 para cadastro. Salários chegam a R$ 5.999,54 e provas em abril de 2027.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "concurso",
+    "titulo": "Concurso José de Freitas (PI): Prefeitura oferece 96 vagas",
+    "uf": "PI",
+    "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-jose-de-freitas-pi-prefeitura-oferece-301-vagas/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
     "atualizado_em": "2026-12-24T15:50:30.433252+00:00",
     "avisado_em": null,
     "banca": null,
@@ -60443,6 +60522,84 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.956644+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.956644+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Piauí"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Órgão de Boa Hora (PI): prova aplicada fora de SC.",
+    "municipio": "Boa Hora",
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T16:40:21+00:00",
+    "relevancia": "remoto",
+    "resumo": "Concurso da Prefeitura de Boa Hora, no Piauí, terá vencimento de R$ 2.800,00. As inscrições serão recebidas online.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "concurso",
+    "titulo": "Concurso Prefeitura de Boa Hora (PI) tem edital divulgado",
+    "uf": "PI",
+    "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-boa-hora-pi-tem-edital-divulgado/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.956110+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.956109+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Piauí"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Concurso de PI sem município no título; depende de ler o edital.",
+    "municipio": null,
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T16:51:20+00:00",
+    "relevancia": "indefinida",
+    "resumo": "Prefeitura de Bom Jesus, no Piauí, realiza mais uma seleção por meio da banca COPESE/UFPI. São 156 vagas imediatas.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "seletivo",
+    "titulo": "Concurso Prefeitura de Bom Jesus PI: saiu edital com 156 vagas",
+    "uf": "PI",
+    "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-bom-jesus-pi-saiu-edital-com-156-vagas/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
     "atualizado_em": "2026-12-24T15:50:30.434014+00:00",
     "avisado_em": null,
     "banca": null,
@@ -60478,6 +60635,45 @@
     "titulo": "Concurso Prefeitura de Ribeiro Gonçalves (PI): edital aberto",
     "uf": "PI",
     "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-ribeiro-goncalves-pi-edital-aberto/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.954784+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.954783+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Piauí"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Órgão de São Miguel do Tapuio (PI): prova aplicada fora de SC.",
+    "municipio": "São Miguel do Tapuio",
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T17:16:46+00:00",
+    "relevancia": "remoto",
+    "resumo": "Seleção integrada da Prefeitura de São Miguel do Tapuio, Piauí, reúne oportunidades de níveis médio, técnico e superior.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "seletivo",
+    "titulo": "Concurso Prefeitura de São Miguel do Tapuio (PI): 60 vagas",
+    "uf": "PI",
+    "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-sao-miguel-do-tapuio-pi-60-vagas/"
   },
   {
     "alvo": null,
@@ -60521,7 +60717,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:30.429541+00:00",
+    "atualizado_em": "2026-12-24T18:00:14.960780+00:00",
     "avisado_em": null,
     "banca": null,
     "coletado_em": "2026-12-24T15:50:30.429540+00:00",
@@ -60553,7 +60749,7 @@
     "salario_manual": false,
     "situacao": "edital_publicado",
     "tipo": "concurso",
-    "titulo": "Concurso Prefeitura de União, PI: inscrição para 465 vagas",
+    "titulo": "Concurso Prefeitura de União, PI: inscrição para 155 vagas",
     "uf": "PI",
     "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/concurso-prefeitura-de-uniao-pi-inscricao-para-465-vagas/"
   },
@@ -60595,6 +60791,45 @@
     "titulo": "Prefeitura de Arraial, no Piauí, abre concurso para 5 cargos",
     "uf": "PI",
     "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/prefeitura-de-arraial-no-piaui-abre-concurso-de-nivel-superior/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.949910+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.949905+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Piauí"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Concurso de PI sem município no título; depende de ler o edital.",
+    "municipio": null,
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T17:47:55+00:00",
+    "relevancia": "indefinida",
+    "resumo": "Prefeitura de São José do Peixe, Piauí, reúne 52 oportunidades imediatas de níveis médio, técnico e superior, além de 113 cadastros.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "concurso",
+    "titulo": "Prefeitura de São José do Peixe, PI abre concurso com 52 vagas",
+    "uf": "PI",
+    "url": "https://concursosnobrasil.com/concursos/pi/2026/12/24/prefeitura-de-sao-jose-do-peixe-pi-abre-concurso-com-52-vagas/"
   },
   {
     "alvo": null,
@@ -68868,6 +69103,84 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.955543+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.955542+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Paraná"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Concurso de PR sem município no título; depende de ler o edital.",
+    "municipio": null,
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T17:02:45+00:00",
+    "relevancia": "indefinida",
+    "resumo": "Processo seletivo Prefeitura de Jaguariaíva, no estado do Paraná, tem oportunidades de níveis fundamental, médio e superior.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "seletivo",
+    "titulo": "Prefeitura de Jaguariaíva, no Paraná, abre 36 vagas em seletivo",
+    "uf": "PR",
+    "url": "https://concursosnobrasil.com/concursos/pr/2026/12/24/prefeitura-de-jaguariaiva-no-parana-abre-36-vagas-em-seletivo/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.952741+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.952740+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Paraná"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Concurso de PR sem município no título; depende de ler o edital.",
+    "municipio": null,
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T17:20:16+00:00",
+    "relevancia": "indefinida",
+    "resumo": "Edital divulgado pela Prefeitura de Palmital oferece vagas de estágio remunerado em diferentes áreas de formação, com inscrições gratuitas.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "concurso",
+    "titulo": "Prefeitura de Palmital PR abre 88 vagas de estágio",
+    "uf": "PR",
+    "url": "https://concursosnobrasil.com/concursos/pr/2026/12/24/prefeitura-de-palmital-pr-abre-88-vagas-de-estagio/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
     "atualizado_em": "2026-12-24T15:50:30.437471+00:00",
     "avisado_em": null,
     "banca": null,
@@ -71401,6 +71714,45 @@
     "titulo": "Seletivo Prefeitura de São José do Vale do Rio Preto RJ: 11 vagas",
     "uf": "RJ",
     "url": "https://concursosnobrasil.com/concursos/rj/2026/12/17/seletivo-prefeitura-de-sao-jose-do-vale-do-rio-preto-rj-11-vagas/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.958035+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.958034+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Rio de Janeiro"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Órgão de Teresópolis (RJ): prova aplicada fora de SC.",
+    "municipio": "Teresópolis",
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T16:11:44+00:00",
+    "relevancia": "remoto",
+    "resumo": "Processo seletivo Prefeitura de Teresópolis, no estado do Rio de Janeiro, é divulgado com oportunidades na educação.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "seletivo",
+    "titulo": "Prefeitura de Teresópolis (RJ) anuncia seletivo com 160 vagas",
+    "uf": "RJ",
+    "url": "https://concursosnobrasil.com/concursos/rj/2026/12/24/prefeitura-de-teresopolis-rj-anuncia-seletivo-com-160-vagas/"
   },
   {
     "alvo": null,
@@ -92229,6 +92581,45 @@
     "titulo": "Concurso Prefeitura de Hulha Negra (RS): 80 vagas em edital",
     "uf": "RS",
     "url": "https://concursosnobrasil.com/concursos/rs/2026/12/23/concurso-prefeitura-de-hulha-negra-rs-80-vagas-em-edital/"
+  },
+  {
+    "alvo": null,
+    "alvo_prioritario": false,
+    "atualizado_em": "2026-12-24T18:00:14.959159+00:00",
+    "avisado_em": null,
+    "banca": null,
+    "coletado_em": "2026-12-24T18:00:14.959158+00:00",
+    "data_prova": null,
+    "detalhado_em": null,
+    "elegibilidade": "a_confirmar",
+    "escolaridade": null,
+    "extra": {
+      "categorias": [
+        "Rio Grande do Sul"
+      ]
+    },
+    "fonte": "concursosnobrasil",
+    "idade_maxima": null,
+    "inscricoes_ate": null,
+    "inscricoes_de": null,
+    "interesse": null,
+    "motivo_alvo": null,
+    "motivo_elegibilidade": null,
+    "motivo_relevancia": "Órgão de Pelotas (RS): prova aplicada fora de SC.",
+    "municipio": "Pelotas",
+    "municipio_confirmado": false,
+    "notas": null,
+    "orgao": null,
+    "publicado_em": "2026-12-24T15:57:03+00:00",
+    "relevancia": "remoto",
+    "resumo": "Processo seletivo Prefeitura de Pelotas, no Rio Grande do sul, oferece 90 vagas na Educação, com salários de até R$ 2.236,20.",
+    "salario": null,
+    "salario_manual": false,
+    "situacao": "edital_publicado",
+    "tipo": "seletivo",
+    "titulo": "Prefeitura de Pelotas (RS): editais somam 90 vagas em seleção",
+    "uf": "RS",
+    "url": "https://concursosnobrasil.com/concursos/rs/2026/12/24/prefeitura-de-pelotas-rs-editais-somam-90-vagas-em-selecao/"
   },
   {
     "alvo": null,
@@ -140736,7 +141127,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.943554+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.361415+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.251241+00:00",
@@ -140777,7 +141168,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.944317+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.361986+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.252590+00:00",
@@ -141515,7 +141906,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.940692+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.359338+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.245070+00:00",
@@ -141556,7 +141947,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.936239+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.356001+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.234877+00:00",
@@ -141597,7 +141988,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.940295+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.359020+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.244418+00:00",
@@ -141638,7 +142029,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.935123+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.355123+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.232352+00:00",
@@ -144098,7 +144489,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.912954+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.338590+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.180502+00:00",
@@ -144139,7 +144530,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.912536+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.338276+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.179727+00:00",
@@ -144180,7 +144571,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.918857+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.343174+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.195945+00:00",
@@ -144221,7 +144612,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.916198+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.340964+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.187801+00:00",
@@ -144262,7 +144653,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.918468+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.342801+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.195072+00:00",
@@ -144344,7 +144735,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.911318+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.337326+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.176220+00:00",
@@ -145861,7 +146252,7 @@
   {
     "alvo": "principal",
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.868324+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.305864+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.061132+00:00",
@@ -147019,7 +147410,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.876297+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.311646+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.078467+00:00",
@@ -147634,7 +148025,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.880444+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.314743+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.087598+00:00",
@@ -147716,7 +148107,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.877266+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.312395+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.080455+00:00",
@@ -148167,7 +148558,7 @@
   {
     "alvo": "principal",
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.863154+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.301949+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.051696+00:00",
@@ -148424,7 +148815,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.868790+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.306244+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.061891+00:00",
@@ -148793,7 +149184,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.854235+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.295365+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.033534+00:00",
@@ -149941,7 +150332,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.847581+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.290415+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.021849+00:00",
@@ -150228,7 +150619,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.850743+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.292785+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.027317+00:00",
@@ -150269,7 +150660,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.841430+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.285697+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.009837+00:00",
@@ -150310,7 +150701,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.847182+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.290053+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.021229+00:00",
@@ -150966,7 +151357,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.961200+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.374939+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.288246+00:00",
@@ -151007,7 +151398,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.960435+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.374343+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.286528+00:00",
@@ -151048,7 +151439,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.954409+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.369437+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.275046+00:00",
@@ -151089,7 +151480,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.960838+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.374666+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.287509+00:00",
@@ -151376,7 +151767,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.957798+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.372232+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.280859+00:00",
@@ -151540,7 +151931,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.955822+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.370795+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.277290+00:00",
@@ -151581,7 +151972,7 @@
   {
     "alvo": "principal",
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.839033+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.283924+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.005149+00:00",
@@ -152083,7 +152474,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.833931+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.280039+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.995176+00:00",
@@ -152124,7 +152515,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.834678+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.280607+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.996549+00:00",
@@ -152165,7 +152556,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.833516+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.279739+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.994566+00:00",
@@ -152206,7 +152597,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.834304+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.280328+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.995912+00:00",
@@ -152370,7 +152761,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.838465+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.283498+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:06.003932+00:00",
@@ -152411,7 +152802,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.835752+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.281393+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.998480+00:00",
@@ -152657,7 +153048,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.825877+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.273895+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.978478+00:00",
@@ -153067,7 +153458,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.823776+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.272283+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.974642+00:00",
@@ -153108,7 +153499,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.824170+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.272569+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.975286+00:00",
@@ -153149,7 +153540,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.823360+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.271957+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.973868+00:00",
@@ -153190,7 +153581,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.825175+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.273380+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.977248+00:00",
@@ -153436,7 +153827,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.831185+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.277959+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.989566+00:00",
@@ -153477,7 +153868,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.830442+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.277397+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.987570+00:00",
@@ -153518,7 +153909,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.827289+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.274979+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.981133+00:00",
@@ -153682,7 +154073,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.826266+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.274197+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.979096+00:00",
@@ -153723,7 +154114,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.830077+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.277110+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.986621+00:00",
@@ -154215,7 +154606,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.807888+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.259988+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.940805+00:00",
@@ -154256,7 +154647,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.807476+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.259688+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.940152+00:00",
@@ -154297,7 +154688,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.811470+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.262665+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.949246+00:00",
@@ -154338,7 +154729,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.811881+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.263035+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.950197+00:00",
@@ -154379,7 +154770,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.815064+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.265639+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.956627+00:00",
@@ -154420,7 +154811,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.807064+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.259370+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.939177+00:00",
@@ -154461,7 +154852,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.806641+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.259047+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.938508+00:00",
@@ -154502,7 +154893,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.812980+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.263977+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.953004+00:00",
@@ -154707,7 +155098,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.817045+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.267107+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.961044+00:00",
@@ -154748,7 +155139,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.816262+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.266539+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.959785+00:00",
@@ -154789,7 +155180,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.814218+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.264987+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.954995+00:00",
@@ -155035,7 +155426,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.813817+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.264651+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.954377+00:00",
@@ -155076,7 +155467,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.815439+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.265922+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.957793+00:00",
@@ -155117,7 +155508,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.816626+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.266806+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.960430+00:00",
@@ -155158,7 +155549,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.819825+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.269190+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.966487+00:00",
@@ -155650,7 +156041,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.802393+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.255872+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.931339+00:00",
@@ -155691,7 +156082,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.801588+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.255233+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.930067+00:00",
@@ -155742,7 +156133,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.801995+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.255553+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.930692+00:00",
@@ -155783,7 +156174,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.797042+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.250914+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.921197+00:00",
@@ -156041,7 +156432,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.803229+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.256528+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.932736+00:00",
@@ -156082,7 +156473,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.805464+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.258211+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.936696+00:00",
@@ -156123,7 +156514,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.800841+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.254658+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.928815+00:00",
@@ -156176,7 +156567,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.798538+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.252522+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.924859+00:00",
@@ -156230,7 +156621,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.806240+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.258750+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.937893+00:00",
@@ -156353,7 +156744,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.802812+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.256193+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.931951+00:00",
@@ -156476,7 +156867,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.789083+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.244960+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.908094+00:00",
@@ -156527,7 +156918,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.788642+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.244676+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.907017+00:00",
@@ -156580,7 +156971,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.796634+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.250595+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.920445+00:00",
@@ -156632,7 +157023,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.796219+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.250269+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.919815+00:00",
@@ -156890,7 +157281,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.791065+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.246457+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.911423+00:00",
@@ -156944,7 +157335,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.792658+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.247632+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.913884+00:00",
@@ -157038,7 +157429,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.788250+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.244377+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.905257+00:00",
@@ -157091,7 +157482,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.789781+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.245454+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.909556+00:00",
@@ -157143,7 +157534,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.791786+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.246982+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.912573+00:00",
@@ -157196,7 +157587,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.793914+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.248505+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.915736+00:00",
@@ -157249,7 +157640,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.794265+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.248763+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.916367+00:00",
@@ -157343,7 +157734,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.793124+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.247940+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.914505+00:00",
@@ -157396,7 +157787,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.793531+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.248231+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.915124+00:00",
@@ -157612,7 +158003,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.782780+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.240116+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.893728+00:00",
@@ -158073,7 +158464,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.784392+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.241370+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.897617+00:00",
@@ -158372,7 +158763,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.786938+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.243398+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.902738+00:00",
@@ -158425,7 +158816,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.777422+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.236205+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.882277+00:00",
@@ -158478,7 +158869,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.777825+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.236514+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.882885+00:00",
@@ -158736,7 +159127,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.784018+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.241062+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.897003+00:00",
@@ -158788,7 +159179,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.784782+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.241655+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.898247+00:00",
@@ -158923,7 +159314,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.772415+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.232425+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.871577+00:00",
@@ -158976,7 +159367,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.768436+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.229645+00:00",
     "avisado_em": "2026-09-18T04:13:57.909849+00:00",
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.865394+00:00",
@@ -159724,7 +160115,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.776132+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.235245+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.879677+00:00",
@@ -159775,7 +160166,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.775768+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.234975+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.878796+00:00",
@@ -159827,7 +160218,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.774373+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.233894+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.875647+00:00",
@@ -159879,7 +160270,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.773995+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.233613+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.874921+00:00",
@@ -159931,7 +160322,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.773564+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.233305+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.874208+00:00",
@@ -160065,7 +160456,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.769825+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.230486+00:00",
     "avisado_em": "2026-09-18T04:13:57.909886+00:00",
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.866602+00:00",
@@ -160201,7 +160592,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.770325+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.230868+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.867275+00:00",
@@ -160541,7 +160932,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:42.821191+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.270237+00:00",
     "avisado_em": null,
     "banca": "FEPESE",
     "coletado_em": "2026-09-18T04:12:05.968934+00:00",
@@ -164196,7 +164587,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:43.816811+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.700109+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.328658+00:00",
@@ -164272,7 +164663,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:43.812062+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.696434+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.318618+00:00",
@@ -164549,7 +164940,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:43.817301+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.700425+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.330411+00:00",
@@ -166773,7 +167164,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:43.814000+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.698023+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.323277+00:00",
@@ -167687,7 +168078,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:43.818207+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.701062+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.332889+00:00",
@@ -167725,7 +168116,7 @@
   {
     "alvo": null,
     "alvo_prioritario": false,
-    "atualizado_em": "2026-12-24T15:50:43.814449+00:00",
+    "atualizado_em": "2026-12-24T18:00:27.698402+00:00",
     "avisado_em": null,
     "banca": "IESES",
     "coletado_em": "2026-09-18T20:03:44.324151+00:00",
