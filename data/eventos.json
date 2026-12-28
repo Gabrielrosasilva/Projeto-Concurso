@@ -817,6 +817,30 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/editais/385",
+    "data": "2026-12-28T21:46:46.664782+00:00",
+    "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
+    "link": "https://concurso.idib.org.br/editais/385",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/editais/386",
+    "data": "2026-12-28T21:46:46.665808+00:00",
+    "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
+    "link": "https://concurso.idib.org.br/editais/386",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concurso.idib.org.br/editais/387",
+    "data": "2026-12-28T21:46:46.666376+00:00",
+    "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
+    "link": "https://concurso.idib.org.br/editais/387",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concurso.idib.org.br/editais/388",
     "data": "2026-12-24T15:51:45.135605+00:00",
     "descricao": "Entrou no radar pela fonte idib, como inscricoes_abertas",
@@ -4101,6 +4125,22 @@
     "data": "2026-12-23T15:50:52.161288+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/mg/2026/12/23/prefeitura-de-luisburgo-mg-111-vagas-em-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/28/prefeitura-de-itapaje-ce-realiza-processo-seletivo/",
+    "data": "2026-12-28T21:45:36.309245+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/28/prefeitura-de-itapaje-ce-realiza-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/28/prefeitura-de-sabara-mg-anuncia-140-vagas-em-seletivo/",
+    "data": "2026-12-28T21:45:36.309844+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/28/prefeitura-de-sabara-mg-anuncia-140-vagas-em-seletivo/",
     "tipo": "apareceu"
   },
   {
@@ -7557,6 +7597,22 @@
     "data": "2026-12-24T15:50:30.430070+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/rs/2026/12/24/processo-seletivo-tupancireta-rs-prefeitura-publica-edital/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/28/prefeitura-de-boa-vista-do-burica-rs-abre-5-vagas-em-seletivo/",
+    "data": "2026-12-28T21:45:36.304698+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/28/prefeitura-de-boa-vista-do-burica-rs-abre-5-vagas-em-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/28/prefeitura-de-constantina-rs-anuncia-selecao-com-99-vagas/",
+    "data": "2026-12-28T21:45:36.308512+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/28/prefeitura-de-constantina-rs-anuncia-selecao-com-99-vagas/",
     "tipo": "apareceu"
   },
   {
@@ -11926,6 +11982,14 @@
     "descricao": "Entrou no radar pela fonte fepese, como inscricoes_abertas",
     "link": "https://fepese.org.br/concurso/2026-prefeitura-municipal-de-vargem/",
     "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://fepese.org.br/concurso/2026-prefeitura-municipal-de-vargem/",
+    "data": "2026-12-28T21:45:48.430978+00:00",
+    "descricao": "Situacao: inscricoes_abertas -> edital_publicado",
+    "link": "https://fepese.org.br/concurso/2026-prefeitura-municipal-de-vargem/",
+    "tipo": "edital_publicado"
   },
   {
     "avisado_em": null,
