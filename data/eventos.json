@@ -1809,6 +1809,14 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/am/2026/12/31/processo-seletivo-prefeitura-de-japura-am-edital-e-inscricao/",
+    "data": "2026-12-31T16:27:52.640942+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/am/2026/12/31/processo-seletivo-prefeitura-de-japura-am-edital-e-inscricao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/ap/2026/10/01/concurso-gcm-de-santana-ap-promove-edital-com-100-vagas-de-nivel-medio/",
     "data": "2026-10-01T15:50:58.347561+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -2861,6 +2869,14 @@
     "data": "2026-12-30T16:41:30.644657+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/es/2026/12/30/processo-seletivo-prefeitura-de-fundao-es-tem-edital-publicado/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/es/2026/12/31/prefeitura-de-sao-mateus-no-espirito-santo-anuncia-seletivo/",
+    "data": "2026-12-31T16:27:52.627858+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/es/2026/12/31/prefeitura-de-sao-mateus-no-espirito-santo-anuncia-seletivo/",
     "tipo": "apareceu"
   },
   {
@@ -4321,6 +4337,46 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/concurso-unificado-mg-edital-abre-307-vagas-em-seis-orgaos/",
+    "data": "2026-12-31T16:27:52.639666+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/31/concurso-unificado-mg-edital-abre-307-vagas-em-seis-orgaos/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/fha-em-minas-gerais-lanca-processo-seletivo/",
+    "data": "2026-12-31T16:27:52.636993+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/31/fha-em-minas-gerais-lanca-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/hob-em-mg-publica-tres-novos-editais-de-processo-seletivo/",
+    "data": "2026-12-31T16:27:52.634848+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/31/hob-em-mg-publica-tres-novos-editais-de-processo-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/prefeitura-de-jaiba-em-minas-gerais-abre-204-vagas-em-seletivo/",
+    "data": "2026-12-31T16:27:52.635566+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/31/prefeitura-de-jaiba-em-minas-gerais-abre-204-vagas-em-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/processo-seletivo-prefeitura-de-sao-tiago-mg-15-vagas/",
+    "data": "2026-12-31T16:27:52.640309+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mg/2026/12/31/processo-seletivo-prefeitura-de-sao-tiago-mg-15-vagas/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/ms/2026/09/25/ms-prefeitura-de-coxim-promove-edital-com-vaga-de-nivel-fundamental/",
     "data": "2026-09-26T13:29:04.530844+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -4977,6 +5033,22 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mt/2026/12/31/prefeitura-de-porto-alegre-do-norte-mt-abre-18-vagas-em-selecao/",
+    "data": "2026-12-31T16:27:52.636331+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mt/2026/12/31/prefeitura-de-porto-alegre-do-norte-mt-abre-18-vagas-em-selecao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/mt/2026/12/31/prefeitura-de-sao-jose-do-xingu-mt-abre-42-vagas-em-seletivo/",
+    "data": "2026-12-31T16:27:52.632557+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/mt/2026/12/31/prefeitura-de-sao-jose-do-xingu-mt-abre-42-vagas-em-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://concursosnobrasil.com/concursos/pa/2026/10/23/concurso-camara-de-sao-geraldo-do-araguaia-pa-tem-edital-publicado/",
     "data": "2026-10-23T13:30:57.580906+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
@@ -5101,6 +5173,22 @@
     "data": "2026-12-30T16:41:30.639175+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/pb/2026/12/30/prefeitura-de-itapororoca-pb-divulga-edital-de-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pb/2026/12/31/processo-seletivo-prefeitura-de-sao-francisco-pb-saiu-edital/",
+    "data": "2026-12-31T16:27:52.639000+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pb/2026/12/31/processo-seletivo-prefeitura-de-sao-francisco-pb-saiu-edital/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/pb/2026/12/31/processo-seletivo-sao-francisco-pb-prefeitura-abre-novo-edital/",
+    "data": "2026-12-31T16:27:52.638338+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/pb/2026/12/31/processo-seletivo-sao-francisco-pb-prefeitura-abre-novo-edital/",
     "tipo": "apareceu"
   },
   {
@@ -7925,6 +8013,38 @@
     "data": "2026-12-30T18:50:20.126744+00:00",
     "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
     "link": "https://concursosnobrasil.com/concursos/rs/2026/12/30/prefeitura-de-santo-antonio-da-patrulha-rs-abre-seletivos/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/31/prefeitura-de-porto-xavier-no-rio-grande-do-sul-abre-selecao/",
+    "data": "2026-12-31T16:27:52.637695+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/31/prefeitura-de-porto-xavier-no-rio-grande-do-sul-abre-selecao/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/31/prefeitura-de-sao-pedro-do-butia-rs-lanca-seletivo/",
+    "data": "2026-12-31T16:27:52.634156+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/31/prefeitura-de-sao-pedro-do-butia-rs-lanca-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/31/prefeitura-de-sao-sepe-rs-abre-cinco-vagas-cadastro-em-seletivo/",
+    "data": "2026-12-31T16:27:52.633425+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/31/prefeitura-de-sao-sepe-rs-abre-cinco-vagas-cadastro-em-seletivo/",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://concursosnobrasil.com/concursos/rs/2026/12/31/seletivo-prefeitura-de-santa-vitoria-do-palmar-rs-saiu-edital/",
+    "data": "2026-12-31T16:27:52.641622+00:00",
+    "descricao": "Entrou no radar pela fonte concursosnobrasil, como edital_publicado",
+    "link": "https://concursosnobrasil.com/concursos/rs/2026/12/31/seletivo-prefeitura-de-santa-vitoria-do-palmar-rs-saiu-edital/",
     "tipo": "apareceu"
   },
   {
@@ -12849,6 +12969,14 @@
   },
   {
     "avisado_em": null,
+    "concurso_url": "https://www.bc.sc.gov.br/noticia/45432",
+    "data": "2026-12-31T16:28:59.149003+00:00",
+    "descricao": "Entrou no radar pela fonte prefeitura_bc, como prevista",
+    "link": "https://www.bc.sc.gov.br/noticia/45432",
+    "tipo": "apareceu"
+  },
+  {
+    "avisado_em": null,
     "concurso_url": "https://www.institutoaocp.org.br/concursos/259",
     "data": "2026-10-11T17:49:01.886968+00:00",
     "descricao": "Entrou no radar pela fonte aocp, como edital_publicado",
@@ -13302,6 +13430,14 @@
     "descricao": "Situacao: inscricoes_abertas -> edital_publicado",
     "link": "https://www.institutoaocp.org.br/concursos/727",
     "tipo": "edital_publicado"
+  },
+  {
+    "avisado_em": null,
+    "concurso_url": "https://www.institutoaocp.org.br/concursos/728",
+    "data": "2026-12-31T16:28:57.402943+00:00",
+    "descricao": "Entrou no radar pela fonte aocp, como edital_publicado",
+    "link": "https://www.institutoaocp.org.br/concursos/728",
+    "tipo": "apareceu"
   },
   {
     "avisado_em": null,
